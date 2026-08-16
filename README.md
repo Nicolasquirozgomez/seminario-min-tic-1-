@@ -1,0 +1,1 @@
+# seminario-min-tic-1-
